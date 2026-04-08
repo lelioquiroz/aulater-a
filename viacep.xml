@@ -1,0 +1,20 @@
+<endereco>
+<cep1>
+    <cep>06703-710</cep>
+    <rua>Rua Rondonia</rua>
+    <bairro>Jardim Rosalina</bairro>
+    <cidade>Cotia</cidade>
+</cep1>
+<cep2>
+    <cep>01504-000</cep>
+    <rua>Rua Vergueiro</rua>
+    <bairro>Vergueiro</bairro>
+    <cidade>São Paulo</cidade>
+</cep2>
+<cep3>
+    <cep>06717-235</cep>
+    <rua>Rua Topázio</rua>
+    <bairro>Jardim Nomura</bairro>
+    <cidade>Cotia</cidade>
+</cep3>
+</endereco>
